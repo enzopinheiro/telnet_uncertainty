@@ -1,0 +1,4 @@
+slurmstepd: error: *** JOB 49359289 ON ng20504 CANCELLED AT 2025-09-08T03:35:45 ***
+cpu
+Plotting ...
+Time elapsed: 2:17:32.747552
